@@ -1,0 +1,7 @@
+version: 1
+environment:
+  packages: [python-3.13]
+checks:
+  amandigital-safety:
+    script: |
+      python3 scan.py .
